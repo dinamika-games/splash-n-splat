@@ -355,7 +355,7 @@ Before you commit, run:
 venv/bin/python dev/continuous_integration/precommit.py --overwrite
 ```
 
-It formats the code (gdformat, dotnet format, black), lints the GDScripts, runs the C# unit tests, builds the game, imports the project, type-checks every GDScript and runs the Godot tests.
+It formats the code (gdformat, dotnet format, black), lints the GDScripts and the GitHub workflows (actionlint with shellcheck), runs the C# unit tests, builds the game, imports the project, type-checks every GDScript and runs the Godot tests.
 Without `--overwrite`, it only checks the formatting; this is what the continuous integration runs.
 Select or skip steps with `--select` and `--skip`, e.g., `--select dotnet-test`.
 
